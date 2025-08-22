@@ -1,0 +1,101 @@
+{
+  "sources": [
+    {
+      "id": "src_ods_creatine",
+      "title": "ODS Fact Sheet: Creatine",
+      "url": "https://example.org/ods/creatine",
+      "publisher": "NIH ODS",
+      "last_reviewed": "2024-01-15"
+    },
+    {
+      "id": "src_ods_whey",
+      "title": "Protein (Whey) Overview",
+      "url": "https://example.org/ods/protein",
+      "publisher": "NIH ODS",
+      "last_reviewed": "2024-02-03"
+    },
+    {
+      "id": "src_ods_beta_alanine",
+      "title": "Beta-Alanine",
+      "url": "https://example.org/ods/beta-alanine",
+      "publisher": "NIH ODS",
+      "last_reviewed": "2023-11-12"
+    },
+    {
+      "id": "src_ods_caffeine",
+      "title": "Caffeine Safety",
+      "url": "https://example.org/ods/caffeine",
+      "publisher": "NIH ODS",
+      "last_reviewed": "2023-10-05"
+    },
+    {
+      "id": "src_electrolytes",
+      "title": "Electrolytes for Endurance",
+      "url": "https://example.org/ods/electrolytes",
+      "publisher": "Sports Nutrition Ref",
+      "last_reviewed": "2023-08-01"
+    }
+  ],
+  "ingredients": [
+    {
+      "id": "ing_creatine",
+      "name": "Creatine Monohydrate",
+      "category": "performance",
+      "default_dosage": 3,
+      "unit": "g",
+      "status": "allowed",
+      "risk_notes": "",
+      "source_record_id": "src_ods_creatine"
+    },
+    {
+      "id": "ing_whey",
+      "name": "Whey Protein",
+      "category": "protein",
+      "default_dosage": 25,
+      "unit": "g",
+      "status": "allowed",
+      "risk_notes": "",
+      "source_record_id": "src_ods_whey"
+    },
+    {
+      "id": "ing_beta_alanine",
+      "name": "Beta-Alanine",
+      "category": "performance",
+      "default_dosage": 3.2,
+      "unit": "g",
+      "status": "allowed",
+      "risk_notes": "May cause paresthesia.",
+      "source_record_id": "src_ods_beta_alanine"
+    },
+    {
+      "id": "ing_caffeine",
+      "name": "Caffeine (Anhydrous)",
+      "category": "stimulant",
+      "default_dosage": 200,
+      "unit": "mg",
+      "status": "allowed",
+      "risk_notes": "Avoid if caffeine sensitive.",
+      "source_record_id": "src_ods_caffeine"
+    },
+    {
+      "id": "ing_electrolytes",
+      "name": "Electrolyte Blend (Na/K/Mg)",
+      "category": "hydration",
+      "default_dosage": 1,
+      "unit": "serving",
+      "status": "allowed",
+      "risk_notes": "",
+      "source_record_id": "src_electrolytes"
+    },
+    {
+      "id": "ing_dmaa",
+      "name": "DMAA",
+      "category": "stimulant",
+      "default_dosage": 50,
+      "unit": "mg",
+      "status": "denied",
+      "risk_notes": "Not compliant.",
+      "source_record_id": "src_denied_placeholder"
+    }
+  ]
+}
